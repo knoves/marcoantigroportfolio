@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Marco F. Antigro — Student Developer and Gaming Portfolio">
+    <title>Marco F. Antigro | MARCO.DEV</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="site-shell">
+        <header class="site-header">
+            <a class="brand" href="#home" aria-label="Marco F. Antigro home">
+                <img class="brand-avatar" src="c:\Users\USER\Downloads\Cinematic Black Suit Studio Portrait.png" alt="Marco profile placeholder">
+                <span class="brand-copy"><strong>Marco F. Antigro</strong><small>GAMING DEVELOPER PROFILE</small></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+            <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+                <a href="#home">HOME</a>
+                <a href="#about">PROFILE</a>
+                <a href="#projects">MISSIONS</a>
+                <a href="#skills">ABILITIES</a>
+                <a href="#contact">CONTACT</a>
+            </nav>
+            <a class="button button-small header-cta" href="#contact">CONNECT <span>↗</span></a>
+        </header>
+
+        <main>
+            <section class="hero section-wrap" id="home">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="eyebrow-mark">▶</span> PLAYER PROFILE // PORTFOLIO SYSTEM</p>
+                    <p class="online-status"><span class="status-dot"></span> PLAYER STATUS: ONLINE</p>
+                    <h1>WELCOME,<br><span class="gradient-text">PLAYER!</span></h1>
+                    <p class="level-label">LEVEL 02 <span class="level-line"></span></p>
+                    <h2 class="player-name">MARCO F. ANTIGRO</h2>
+                    <p class="role-label">STUDENT DEVELOPER <span>•</span> PROGRAMMER</p>
+                    <p class="hero-description">
+                        Welcome to my digital world. I am a Computer Science student passionate about programming, technology, creativity, and developing useful digital solutions.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button" href="#projects">▶ START EXPLORING</a>
+                        <a class="button button-outline" href="#about">PLAYER PROFILE</a>
+                    </div>
+                    <div class="hero-meta"><span>✦</span> LEARNING • BUILDING • LEVELING UP</div>
+                </div>
+
+                <div class="hero-art">
+                    <div class="art-glow"></div>
+                    <div class="portrait-frame">
+                        <div class="portrait-topline"><span>PLAYER AVATAR</span><span>001 / ONLINE</span></div>
+                        <img src="images/profile.svg" alt="Profile image placeholder for Marco" class="hero-portrait">
+                        <div class="portrait-caption">
+                            <span class="portrait-icon">✦</span>
+                            <span><strong>PLAYER 01</strong><small>STUDENT DEVELOPER</small></span>
+                            <span class="portrait-status">● ACTIVE</span>
+                        </div>
+                    </div>
+                    <div class="floating-chip chip-one">{" "} <span>⌘</span> CODE MODE</div>
+                    <div class="floating-chip chip-two"><span>✧</span> LEVEL UP</div>
+                </div>
+            </section>
+
+            <section class="gallery-section section-wrap" aria-labelledby="galleryTitle">
+                <div class="section-heading compact-heading">
+                    <div>
+                        <p class="section-kicker">VISUAL LOG // 001</p>
+                        <h2 id="galleryTitle">GAME <span class="gradient-text">GALLERY</span></h2>
+                    </div>
+                    <p class="section-note">A glimpse into my digital world.</p>
+                </div>
+                <div class="gallery-card">
+                    <div class="gallery-top"><span>▶ FEATURED TRANSMISSIONS</span><span id="slideNumber">01 / 03</span></div>
+                    <div class="carousel-window" id="carousel">
+                        <div class="carousel-track" id="carouselTrack">
+                            <article class="gallery-slide">
+                                <img src="images/gaming.svg" alt="Neon gaming setup illustration">
+                                <div class="slide-caption"><span>MISSION VISUAL 01</span>
+                                    <h3>PLAYER SETUP</h3>
+                                    <p>Welcome to my gaming world.</p>
+                                </div>
+                            </article>
+                            <article class="gallery-slide">
+                                <img src="images/coding.svg" alt="Programming workstation illustration">
+                                <div class="slide-caption"><span>MISSION VISUAL 02</span>
+                                    <h3>CODING MODE</h3>
+                                    <p>Turning ideas into digital solutions.</p>
+                                </div>
+                            </article>
+                            <article class="gallery-slide">
+                                <img src="images/technology.svg" alt="Abstract digital technology illustration">
+                                <div class="slide-caption"><span>MISSION VISUAL 03</span>
+                                    <h3>TECH WORLD</h3>
+                                    <p>Exploring creativity through technology.</p>
+                                </div>
+                            </article>
+                        </div>
+                        <button class="carousel-button previous" id="prevSlide" type="button" aria-label="Previous gallery image">‹</button>
+                        <button class="carousel-button next" id="nextSlide" type="button" aria-label="Next gallery image">›</button>
+                    </div>
+                    <div class="gallery-bottom">
+                        <div class="carousel-dots" id="carouselDots" aria-label="Choose gallery image"></div><span class="auto-label"><span class="status-dot"></span> AUTO PLAY</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section section-wrap" id="about">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-kicker">IDENTITY // PLAYER 001</p>
+                        <h2>PLAYER <span class="gradient-text">PROFILE</span></h2>
+                    </div>
+                </div>
+                <div class="profile-panel">
+                    <div class="profile-symbol">MF<span>.</span></div>
+                    <div>
+                        <h3>Hello, I'm Marco!</h3>
+                        <p>
+                            I am a student developer interested in programming, gaming, and technology. I enjoy learning new things, improving my skills, and creating projects that turn ideas into useful digital experiences.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section section-wrap" id="projects">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-kicker">QUEST LOG // COMPLETED & IN PROGRESS</p>
+                        <h2>MY <span class="gradient-text">MISSIONS</span></h2>
+                    </div>
+                    <p class="section-note">Every project is a new challenge.</p>
+                </div>
+                <div class="mission-grid">
+                    <article class="mission-card"><span class="card-number">MISSION 01</span>
+                        <div class="mission-icon purple-icon">&lt;/&gt;</div>
+                        <h3>PROGRAMMING</h3>
+                        <p>Creating programs and practicing problem-solving using Python and C++.</p><span class="card-tag">PYTHON • C++</span></article>
+                    <article class="mission-card"><span class="card-number">MISSION 02</span>
+                        <div class="mission-icon cyan-icon">⌘</div>
+                        <h3>WEB DEVELOPMENT</h3>
+                        <p>Building websites and interactive pages using HTML, CSS, and JavaScript.</p><span class="card-tag">HTML • CSS • JS</span></article>
+                </div>
+            </section>
+
+            <section class="content-section section-wrap" id="skills">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-kicker">PLAYER ATTRIBUTES // SKILL TREE</p>
+                        <h2>MY <span class="gradient-text">ABILITIES</span></h2>
+                    </div>
+                </div>
+                <div class="skills-grid">
+                    <article class="skill-card"><span class="skill-symbol python">Py</span>
+                        <h3>PYTHON</h3>
+                        <p>Programming Language</p>
+                    </article>
+                    <article class="skill-card"><span class="skill-symbol cpp">C++</span>
+                        <h3>C++</h3>
+                        <p>Programming Language</p>
+                    </article>
+                    <article class="skill-card"><span class="skill-symbol html">5</span>
+                        <h3>HTML</h3>
+                        <p>Web Structure</p>
+                    </article>
+                    <article class="skill-card"><span class="skill-symbol css">3</span>
+                        <h3>CSS</h3>
+                        <p>Web Design & Styling</p>
+                    </article>
+                    <article class="skill-card"><span class="skill-symbol js">JS</span>
+                        <h3>JAVASCRIPT</h3>
+                        <p>Web Interactivity</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="contact-section section-wrap" id="contact">
+                <p class="section-kicker">OPEN CHANNEL // CONTACT</p>
+                <h2>READY TO <span class="gradient-text">CONNECT?</span></h2>
+                <p>Thank you for visiting my portfolio. Let's connect and share ideas!</p>
+                <!-- Replace the email address below with your real email address. -->
+                <a class="button" href="mailto:your-email@example.com?subject=Hello%20Marco">SEND MESSAGE ↗</a>
+            </section>
+        </main>
+
+        <footer class="site-footer"><a href="#home">MARCO.DEV</a>
+            <p>© 2026 MARCO.DEV | GAMING DEVELOPER PORTFOLIO</p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+    </div>
+</body>
+
+</html>
