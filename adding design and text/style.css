@@ -1,0 +1,522 @@
+/* =================================
+   MARCO.DEV - GAMING PORTFOLIO
+   FUTURISTIC NEON DESIGN
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --background: #080b18;
+    --panel: #11182b;
+    --purple: #8b5cf6;
+    --blue: #3878ff;
+    --cyan: #00e5ff;
+    --white: #ffffff;
+    --gray: #aab3c8;
+}
+
+body {
+    background: var(--background);
+    color: var(--white);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.portfolio {
+    width: 100%;
+    overflow: hidden;
+}
+
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: rgba(12, 17, 35, 0.95);
+    border-bottom: 1px solid #30265c;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(15px);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--purple);
+    box-shadow: 0 0 15px var(--purple);
+    background: #777;
+}
+
+.logo h2 {
+    color: var(--cyan);
+    font-size: 20px;
+}
+
+.logo p {
+    color: var(--gray);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--cyan);
+    text-shadow: 0 0 12px var(--cyan);
+}
+
+
+/* BUTTONS */
+
+.download,
+.green-btn,
+.outline-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 23px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.download,
+.green-btn {
+    color: white;
+    background: linear-gradient(90deg, var(--purple), var(--blue));
+    box-shadow: 0 0 15px #7049d8;
+}
+
+.download:hover,
+.green-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0 25px var(--blue);
+}
+
+.outline-btn {
+    color: var(--cyan);
+    border: 1px solid var(--cyan);
+    margin-left: 10px;
+}
+
+.outline-btn:hover {
+    color: #080b18;
+    background: var(--cyan);
+    box-shadow: 0 0 20px var(--cyan);
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 80px 8%;
+    background: radial-gradient(circle at 80% 30%, #29205b 0%, transparent 35%), linear-gradient(135deg, #080b18, #11152d);
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.tag {
+    display: inline-block;
+    color: var(--cyan);
+    background: #122b40;
+    border: 1px solid #17678a;
+    padding: 9px 15px;
+    border-radius: 5px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.player-status {
+    color: #38ff9c;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.online-dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    background: #38ff9c;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #38ff9c;
+    margin-right: 8px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 6vw, 75px);
+    line-height: 1.1;
+    font-weight: 900;
+    text-shadow: 0 0 20px #5635a9;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--cyan);
+    font-size: 24px;
+    letter-spacing: 5px;
+    margin-top: 12px;
+}
+
+.player-name {
+    color: var(--purple);
+    margin-top: 20px;
+    font-size: 25px;
+}
+
+.hero h3 {
+    color: var(--cyan);
+    font-size: 14px;
+    margin: 10px 0;
+    letter-spacing: 2px;
+}
+
+.description {
+    color: var(--gray);
+    max-width: 550px;
+    margin: 20px 0 30px;
+}
+
+
+/* GAME GALLERY */
+
+.hero-visual {
+    flex: 1;
+    max-width: 520px;
+}
+
+.image-carousel {
+    background: var(--panel);
+    border: 1px solid #5540a0;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 0 30px #382277;
+}
+
+.carousel-header {
+    display: flex;
+    justify-content: space-between;
+    color: var(--cyan);
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.slide-number {
+    color: var(--purple);
+}
+
+.carousel-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.6s ease;
+}
+
+.slide {
+    flex: 0 0 100%;
+    min-width: 100%;
+    position: relative;
+}
+
+.slide img {
+    display: block;
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+}
+
+.slide-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.95));
+}
+
+.slide-caption h2 {
+    color: var(--cyan);
+}
+
+.slide-caption p {
+    color: white;
+    font-size: 13px;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(110, 75, 230, 0.85);
+    color: white;
+    border: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.carousel-btn:hover {
+    background: var(--cyan);
+    color: #080b18;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border: none;
+    border-radius: 50%;
+    background: #555;
+    cursor: pointer;
+}
+
+.dot.active {
+    background: var(--cyan);
+    box-shadow: 0 0 12px var(--cyan);
+}
+
+
+/* CONTENT SECTIONS */
+
+.content-section {
+    padding: 80px 10%;
+    text-align: center;
+    background: #0c1122;
+    border-top: 1px solid #25264c;
+}
+
+.content-section h2 {
+    color: var(--cyan);
+    font-size: 30px;
+    margin-bottom: 25px;
+    text-shadow: 0 0 12px #245caa;
+}
+
+.content-section>p {
+    color: var(--gray);
+    max-width: 750px;
+    margin: auto;
+}
+
+
+/* PROJECT CARDS */
+
+.project-box {
+    background: linear-gradient(135deg, #151d38, #20163d);
+    border: 1px solid #6545b8;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 20px auto;
+    max-width: 750px;
+    transition: 0.3s;
+}
+
+.project-box h3 {
+    color: var(--purple);
+    margin-bottom: 10px;
+}
+
+.project-box p {
+    color: var(--gray);
+}
+
+.project-box:hover {
+    transform: translateY(-6px);
+    border-color: var(--cyan);
+    box-shadow: 0 0 20px #3d3283;
+}
+
+
+/* SKILLS */
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill {
+    flex: 1 1 180px;
+    max-width: 220px;
+    padding: 30px 20px;
+    background: linear-gradient(145deg, #151c35, #241744);
+    border: 1px solid #6845c8;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.skill h3 {
+    color: var(--cyan);
+    font-size: 20px;
+}
+
+.skill p {
+    color: var(--gray);
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.skill:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 0 25px var(--purple);
+    border-color: var(--cyan);
+}
+
+
+/* CONTACT */
+
+#contact {
+    background: radial-gradient(circle, #24164c, #0c1122 65%);
+}
+
+#contact .green-btn {
+    margin-top: 25px;
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #080b18;
+    border-top: 1px solid #44317d;
+}
+
+footer p {
+    color: var(--cyan);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+
+/* ANIMATION */
+
+@keyframes glow {
+    0%,
+    100% {
+        box-shadow: 0 0 10px var(--purple);
+    }
+    50% {
+        box-shadow: 0 0 25px var(--blue);
+    }
+}
+
+.logo img {
+    animation: glow 3s infinite;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 900px) {
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero-visual {
+        width: 100%;
+    }
+    .description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        padding: 18px;
+    }
+    nav {
+        width: 100%;
+        gap: 12px;
+    }
+    nav a {
+        font-size: 11px;
+    }
+    .download {
+        display: none;
+    }
+    .hero {
+        padding: 55px 6%;
+    }
+    .hero h1 {
+        font-size: 43px;
+    }
+    .hero h1 span {
+        font-size: 18px;
+    }
+    .slide img {
+        height: 230px;
+    }
+    .content-section {
+        padding: 55px 6%;
+    }
+}
